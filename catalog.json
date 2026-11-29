@@ -267,13 +267,13 @@
   },
   {
    "id": "archxq_it_lite",
-   "version": "0.15.0",
+   "version": "0.16.0",
    "author": "Orlando Souza · XQ",
    "author_url": "https://github.com/equipexq",
    "license": "GPL-3.0-or-later",
    "repository": "https://github.com/equipexq/archxq-it-lite",
-   "download": "https://github.com/equipexq/archxq-it-lite/releases/download/v0.15.0/archxq_it_lite-v0.15.0.zip",
-   "sha256": "ec5ed3c3083cb5252846458ce10634cd2b77b939dbc2a822a6f3b5ed0afb7837",
+   "download": "https://github.com/equipexq/archxq-it-lite/releases/download/v0.16.0/archxq_it_lite-v0.16.0.zip",
+   "sha256": "8609c1d102b00451b75fde6ba3fafe398ae42d319b385a41ec0204be83f602bb",
    "ingetrazo": "0.5.8",
    "tags": [
     "architecture",
@@ -294,7 +294,7 @@
    },
    "reviewed": false,
    "added_at": "2026-10-04T22:30Z",
-   "updated_at": "2026-11-27T10:21Z",
+   "updated_at": "2026-11-29T09:29Z",
    "screenshot_sha": "14add5f2868a6a03",
    "thumb": "archxq_it.webp"
   },
@@ -875,6 +875,36 @@
    "updated_at": "2026-11-28T11:12Z",
    "screenshot_sha": "6df771eb5f3c7bba",
    "thumb": "layers_colours.webp"
+  },
+  {
+   "id": "signs",
+   "version": "1.0",
+   "author": "Phillip Edwards (Eddy)",
+   "author_url": "https://github.com/eddy-99",
+   "license": "GPL-3.0-or-later",
+   "repository": "https://github.com/eddy-99/eddys-3d-plugins-ingetrazo",
+   "download": "https://raw.githubusercontent.com/eddy-99/eddys-3d-plugins-ingetrazo/db906292de553144eb2acbc48df6a8aa95e2b897/plugins/3D_Eddys/ed3d_signs.py",
+   "sha256": "bc1cecf632aa29b9ef0c62af8ab0a207c6c137f2ad996b6bf836d28db66a02c4",
+   "ingetrazo": "0.5.11",
+   "tags": [
+    "architecture"
+   ],
+   "screenshot": "signs.webp",
+   "name": {
+    "es": "Carteles y letreros 3D",
+    "en": "3D Signs & Boards",
+    "pt": "Placas e letreiros 3D"
+   },
+   "summary": {
+    "es": "Letreros de nombre de estación, tótems y rótulos ferroviarios, placas esmaltadas y carteles con letras en relieve, en la pared o sobre postes, con farolas e imágenes en blanco y negro, listos para imprimir.",
+    "en": "Station name boards, railway totems, roundels, enamel signs and posters with raised lettering, on a wall or on posts, with lamps and black and white pictures, ready to print.",
+    "pt": "Placas de nome de estação, totens e rodelas ferroviárias, placas esmaltadas e cartazes com letras em relevo, na parede ou em postes, com candeeiros e imagens a preto e branco, prontos a imprimir."
+   },
+   "reviewed": false,
+   "added_at": "2026-11-29T09:29Z",
+   "updated_at": "2026-11-29T09:29Z",
+   "screenshot_sha": "35ddc29f18990a5b",
+   "thumb": "signs.webp"
   },
   {
    "id": "chakkree_tools",
@@ -3043,6 +3073,36 @@
    "thumb": "igz_modify3d.webp"
   },
   {
+   "id": "show_hide",
+   "version": "1.0",
+   "author": "Phillip Edwards (Eddy)",
+   "author_url": "https://github.com/eddy-99",
+   "license": "GPL-3.0-or-later",
+   "repository": "https://github.com/eddy-99/eddys-3d-plugins-ingetrazo",
+   "download": "https://raw.githubusercontent.com/eddy-99/eddys-3d-plugins-ingetrazo/db906292de553144eb2acbc48df6a8aa95e2b897/plugins/3D_Eddys/ed3d_show_hide.py",
+   "sha256": "295b4b120a27b1146c7834ff1ee74351d4144f8be2c77cadf3b9dabd528af14b",
+   "ingetrazo": "0.5.11",
+   "tags": [
+    "productivity"
+   ],
+   "screenshot": "show_hide.webp",
+   "name": {
+    "es": "Mostrar / ocultar 3D",
+    "en": "3D Show / Hide",
+    "pt": "Mostrar / ocultar 3D"
+   },
+   "summary": {
+    "es": "Una ventana pequeña con pestañas para mostrar u ocultar de un clic las partes de tu edificio: muros, suelos, ventanas, puertas, escaparates, tejado, tejas, estructura, chimeneas y canalones, planta por planta.",
+    "en": "One small window with tabs to show or hide the parts of your building in one click: walls, floors, windows, doors, shop fronts, roof, tiles, frame, chimneys and gutters, floor by floor.",
+    "pt": "Uma pequena janela com separadores para mostrar ou ocultar com um clique as partes do teu edifício: paredes, pisos, janelas, portas, montras, telhado, telhas, estrutura, chaminés e caleiras, piso a piso."
+   },
+   "reviewed": false,
+   "added_at": "2026-11-29T09:29Z",
+   "updated_at": "2026-11-29T09:29Z",
+   "screenshot_sha": "54961764059130ed",
+   "thumb": "show_hide.webp"
+  },
+  {
    "id": "motion",
    "version": "0.10.2",
    "author": "Nicolas Marc",
@@ -4241,13 +4301,13 @@
   },
   {
    "id": "topology_tool",
-   "version": "1.3",
+   "version": "1.3.1",
    "author": "Pesi (pesi3d.de)",
    "author_url": "https://github.com/PESI3D",
    "license": "GPL-3.0-or-later",
    "repository": "https://github.com/PESI3D/ingetrazo-topology",
-   "download": "https://github.com/PESI3D/ingetrazo-topology/releases/download/v1.3/topology_tool_1.3.zip",
-   "sha256": "430f35acd672fc17ef133f977073b81747032441437466189c57bddd4872e8ec",
+   "download": "https://github.com/PESI3D/ingetrazo-topology/releases/download/v1.3.1/topology_tool_1.3.1.zip",
+   "sha256": "227ad0004f1ea087aef986931c3b36fab0d7efd922f1fdcba455fb66b9a27ab4",
    "ingetrazo": "0.5.8",
    "tags": [
     "terrain",
@@ -4267,7 +4327,7 @@
    },
    "reviewed": false,
    "added_at": "2026-10-04T05:08Z",
-   "updated_at": "2026-11-08T11:58Z",
+   "updated_at": "2026-11-29T09:29Z",
    "screenshot_sha": "8e41298622a27ae0",
    "thumb": "topology_tool.webp"
   },
