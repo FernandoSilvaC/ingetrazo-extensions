@@ -1,6 +1,6 @@
 {
  "format": 1,
- "generated": "2026-11-28T16:13Z",
+ "generated": "2026-11-29T09:29Z",
  "tags": [
   "analysis",
   "architecture",
@@ -360,6 +360,36 @@
    "updated_at": "2026-10-16T19:37Z",
    "screenshot_sha": "08393acd8d6316c0",
    "thumb": "scenes_play.webp"
+  },
+  {
+   "id": "low_relief",
+   "version": "1.0",
+   "author": "Phillip Edwards (Eddy)",
+   "author_url": "https://github.com/eddy-99",
+   "license": "GPL-3.0-or-later",
+   "repository": "https://github.com/eddy-99/eddys-3d-plugins-ingetrazo",
+   "download": "https://raw.githubusercontent.com/eddy-99/eddys-3d-plugins-ingetrazo/db906292de553144eb2acbc48df6a8aa95e2b897/plugins/3D_Eddys/ed3d_low_relief.py",
+   "sha256": "5b44eaeabf0929ad47259ee84aa774b3153a97287b98260c7a9e068776c01a12",
+   "ingetrazo": "0.5.11",
+   "tags": [
+    "architecture"
+   ],
+   "screenshot": "low_relief.webp",
+   "name": {
+    "es": "Bajorrelieve 3D",
+    "en": "3D Low Relief",
+    "pt": "Baixo-relevo 3D"
+   },
+   "summary": {
+    "es": "Corta cualquier edificio en un modelo en bajorrelieve para colocar contra el fondo: conserva la fachada, la trasera o ambas, cada pieza cortada y rellena, lista para imprimir.",
+    "en": "Cut any building into a low relief model to stand against a backscene: keep the front, the back or both, with every part cut and filled solid, ready to print.",
+    "pt": "Corta qualquer edifício num modelo em baixo-relevo para encostar ao cenário de fundo: mantém a frente, as traseiras ou ambas, cada peça cortada e preenchida, pronta a imprimir."
+   },
+   "reviewed": false,
+   "added_at": "2026-11-29T09:29Z",
+   "updated_at": "2026-11-29T09:29Z",
+   "screenshot_sha": "adc2652fc5ef1b74",
+   "thumb": "low_relief.webp"
   },
   {
    "id": "plugins_toolbar",
@@ -1570,6 +1600,36 @@
    "thumb": "print_scaler.webp"
   },
   {
+   "id": "shop_fronts",
+   "version": "1.0",
+   "author": "Phillip Edwards (Eddy)",
+   "author_url": "https://github.com/eddy-99",
+   "license": "GPL-3.0-or-later",
+   "repository": "https://github.com/eddy-99/eddys-3d-plugins-ingetrazo",
+   "download": "https://raw.githubusercontent.com/eddy-99/eddys-3d-plugins-ingetrazo/db906292de553144eb2acbc48df6a8aa95e2b897/plugins/3D_Eddys/ed3d_shop_fronts.py",
+   "sha256": "584f1d8d3bdb37f3fdc55fa09d4edbfee0460def38a4321c642c514d4188d59f",
+   "ingetrazo": "0.5.11",
+   "tags": [
+    "architecture"
+   ],
+   "screenshot": "shop_fronts.webp",
+   "name": {
+    "es": "Escaparates 3D",
+    "en": "3D Shop Fronts",
+    "pt": "Montras 3D"
+   },
+   "summary": {
+    "es": "Escaparates de época integrados en tus muros: victorianos, eduardianos, art déco de los años 30, de luna de los años 50 y georgianos con ventana mirador, con zócalos, pilastras, rótulos y vestíbulos retranqueados, listos para imprimir.",
+    "en": "Period shop fronts built into your walls: Victorian, Edwardian, 1930s Art Deco, 1950s plate glass and Georgian bow windows, with stallrisers, pilasters, fascia signs and recessed lobbies, ready to print.",
+    "pt": "Montras de época integradas nas tuas paredes: vitorianas, eduardianas, art déco dos anos 30, de vidro dos anos 50 e georgianas com janela saliente, com rodapés, pilastras, letreiros e átrios recuados, prontas a imprimir."
+   },
+   "reviewed": false,
+   "added_at": "2026-11-29T09:29Z",
+   "updated_at": "2026-11-29T09:29Z",
+   "screenshot_sha": "f19ba8b9eabf49c0",
+   "thumb": "shop_fronts.webp"
+  },
+  {
    "id": "igz_tb_scenes",
    "version": "1.1.0",
    "author": "Ezequiel M. Rezende",
@@ -1633,13 +1693,13 @@
   },
   {
    "id": "scale_converter",
-   "version": "1.8",
+   "version": "1.9",
    "author": "Phillip Edwards (Eddy)",
    "author_url": "https://github.com/eddy-99",
    "license": "GPL-3.0-or-later",
    "repository": "https://github.com/eddy-99/eddys-3d-plugins-ingetrazo",
-   "download": "https://raw.githubusercontent.com/eddy-99/eddys-3d-plugins-ingetrazo/e19ac2a013e90f4be632f1c82700efad2891dcc1/plugins/3D_Eddys/ed3d_scale_converter.py",
-   "sha256": "72784158686ec8af265799eaed721cf600670c0fbb114596ae92734d87d94ccd",
+   "download": "https://raw.githubusercontent.com/eddy-99/eddys-3d-plugins-ingetrazo/db906292de553144eb2acbc48df6a8aa95e2b897/plugins/3D_Eddys/ed3d_scale_converter.py",
+   "sha256": "2c67c1e8ce62ba57687658fe54887ecd11567115717f46d6d5e234d1444e4a6a",
    "ingetrazo": "0.5.11",
    "tags": [
     "productivity"
@@ -1657,7 +1717,7 @@
    },
    "reviewed": false,
    "added_at": "2026-11-01T14:54Z",
-   "updated_at": "2026-11-22T23:35Z",
+   "updated_at": "2026-11-29T09:28Z",
    "screenshot_sha": "b087d056d62bc95a",
    "thumb": "scale_converter.webp"
   },
@@ -2647,6 +2707,36 @@
    "thumb": "ja_units_v2.webp"
   },
   {
+   "id": "card_kit",
+   "version": "1.0",
+   "author": "Phillip Edwards (Eddy)",
+   "author_url": "https://github.com/eddy-99",
+   "license": "GPL-3.0-or-later",
+   "repository": "https://github.com/eddy-99/eddys-3d-plugins-ingetrazo",
+   "download": "https://raw.githubusercontent.com/eddy-99/eddys-3d-plugins-ingetrazo/db906292de553144eb2acbc48df6a8aa95e2b897/plugins/3D_Eddys/ed3d_card_kit.py",
+   "sha256": "72c54ae96734ebe3ed1de95c3b40c1571da967b37d9cff05c7987b39d9d0dfdb",
+   "ingetrazo": "0.5.11",
+   "tags": [
+    "architecture"
+   ],
+   "screenshot": "card_kit.webp",
+   "name": {
+    "es": "Kit de cartulina 3D",
+    "en": "3D Card Kit",
+    "pt": "Kit de cartão 3D"
+   },
+   "summary": {
+    "es": "Convierte un edificio 3D en un kit de cartulina para imprimir en papel: cada pared, faldón y chimenea desplegados con pestañas de pegado, a cualquier escala.",
+    "en": "Turn a 3D building into a card kit you print on paper: every wall, roof slope and chimney laid out flat with glue tabs, at any scale.",
+    "pt": "Transforma um edifício 3D num kit de cartão para imprimir em papel: cada parede, água do telhado e chaminé planificadas com abas de colagem, em qualquer escala."
+   },
+   "reviewed": false,
+   "added_at": "2026-11-29T09:29Z",
+   "updated_at": "2026-11-29T09:29Z",
+   "screenshot_sha": "f06ca1a2b3da682c",
+   "thumb": "card_kit.webp"
+  },
+  {
    "id": "ingetrazo_kitchen_maker",
    "version": "1.1.0",
    "author": "aashishzharbade-arch",
@@ -3526,6 +3616,36 @@
    "updated_at": "2026-11-08T02:04Z",
    "screenshot_sha": "77e3b51e5a294510",
    "thumb": "proxy_tool.webp"
+  },
+  {
+   "id": "bridges_arches",
+   "version": "1.0",
+   "author": "Phillip Edwards (Eddy)",
+   "author_url": "https://github.com/eddy-99",
+   "license": "GPL-3.0-or-later",
+   "repository": "https://github.com/eddy-99/eddys-3d-plugins-ingetrazo",
+   "download": "https://raw.githubusercontent.com/eddy-99/eddys-3d-plugins-ingetrazo/db906292de553144eb2acbc48df6a8aa95e2b897/plugins/3D_Eddys/ed3d_bridges_arches.py",
+   "sha256": "e5a94cd27ae8f219b40328492e07cc3ddaa3b721ba28fdeea96cabd6ccd6764f",
+   "ingetrazo": "0.5.11",
+   "tags": [
+    "architecture"
+   ],
+   "screenshot": "bridges_arches.webp",
+   "name": {
+    "es": "Puentes y arcos 3D",
+    "en": "3D Bridges & Arches",
+    "pt": "Pontes e arcos 3D"
+   },
+   "summary": {
+    "es": "Puentes de arco de fábrica y viaductos ferroviarios en pocos clics: siete formas de arco, esviaje, arcos cegados, aletas y pretiles, cada pieza plana para imprimir.",
+    "en": "Masonry arch bridges and railway viaducts in a few clicks: seven arch shapes, skew, infilled arches, wing walls and parapets, every piece laid flat to print.",
+    "pt": "Pontes em arco de alvenaria e viadutos ferroviários em poucos cliques: sete formas de arco, enviesamento, arcos tapados, muros de ala e parapeitos, cada peça plana para imprimir."
+   },
+   "reviewed": false,
+   "added_at": "2026-11-29T09:29Z",
+   "updated_at": "2026-11-29T09:29Z",
+   "screenshot_sha": "f0d99573bf80e88c",
+   "thumb": "bridges_arches.webp"
   },
   {
    "id": "period_doors",
