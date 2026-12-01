@@ -1,6 +1,6 @@
 {
  "format": 1,
- "generated": "2026-12-01T05:36Z",
+ "generated": "2026-12-01T18:49Z",
  "tags": [
   "analysis",
   "architecture",
@@ -2164,13 +2164,13 @@
   },
   {
    "id": "ed3d_openings",
-   "version": "1.7",
+   "version": "1.8",
    "author": "Phillip Edwards (Eddy)",
    "author_url": "https://github.com/eddy-99",
    "license": "GPL-3.0-or-later",
    "repository": "https://github.com/eddy-99/eddys-3d-plugins-ingetrazo",
-   "download": "https://raw.githubusercontent.com/eddy-99/eddys-3d-plugins-ingetrazo/6e457e7775536830ca50d4ab735d42fc1b7efa49/plugins/3D_Eddys/ed3d_openings.py",
-   "sha256": "d6ba1203a1701e440bae40faa775cf6782d909100c9f63f88162efebef764012",
+   "download": "https://raw.githubusercontent.com/eddy-99/eddys-3d-plugins-ingetrazo/0615378af10738e6477f99f0b21b240825540694/plugins/3D_Eddys/ed3d_openings.py",
+   "sha256": "a3c31cd534ea9c558797d78598ff2a3cb965a7e1268e68c161146d8131e38ddd",
    "ingetrazo": "0.5.11",
    "tags": [
     "drawing",
@@ -2189,7 +2189,7 @@
    },
    "reviewed": false,
    "added_at": "2026-11-16T15:08Z",
-   "updated_at": "2026-11-27T09:14Z",
+   "updated_at": "2026-12-01T18:49Z",
    "screenshot_sha": "dad6cee690d36cbe",
    "thumb": "ed3d_openings.webp"
   },
