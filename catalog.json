@@ -267,13 +267,13 @@
   },
   {
    "id": "archxq_it_lite",
-   "version": "0.16.0",
+   "version": "0.16.1",
    "author": "Orlando Souza · XQ",
    "author_url": "https://github.com/equipexq",
    "license": "GPL-3.0-or-later",
    "repository": "https://github.com/equipexq/archxq-it-lite",
-   "download": "https://github.com/equipexq/archxq-it-lite/releases/download/v0.16.0/archxq_it_lite-v0.16.0.zip",
-   "sha256": "8609c1d102b00451b75fde6ba3fafe398ae42d319b385a41ec0204be83f602bb",
+   "download": "https://github.com/equipexq/archxq-it-lite/releases/download/v0.16.1/archxq_it_lite-v0.16.1.zip",
+   "sha256": "f6528c8d8647bb5df9e0a60cfbf15dfbef1e741ac7c497c7daec56e87f7028e5",
    "ingetrazo": "0.5.8",
    "tags": [
     "architecture",
@@ -294,7 +294,7 @@
    },
    "reviewed": false,
    "added_at": "2026-10-04T22:30Z",
-   "updated_at": "2026-11-29T09:29Z",
+   "updated_at": "2026-12-01T20:45Z",
    "screenshot_sha": "14add5f2868a6a03",
    "thumb": "archxq_it.webp"
   },
