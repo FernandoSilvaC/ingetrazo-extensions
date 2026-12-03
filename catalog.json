@@ -1,6 +1,6 @@
 {
  "format": 1,
- "generated": "2026-12-02T15:53Z",
+ "generated": "2026-12-03T17:39Z",
  "tags": [
   "analysis",
   "architecture",
@@ -3895,13 +3895,13 @@
   },
   {
    "id": "render_studio",
-   "version": "0.30.0",
+   "version": "0.30.1",
    "author": "moominot",
    "author_url": "https://github.com/moominot",
    "license": "GPL-3.0-or-later",
    "repository": "https://github.com/moominot/ingetrazo-render-studio",
-   "download": "https://github.com/moominot/ingetrazo-render-studio/releases/download/v0.30.0/render_studio-0.30.0.zip",
-   "sha256": "6e19e2017f94218a7f4ec96019d243933b6ae7e53a2ed8c82d726a689bc12697",
+   "download": "https://github.com/moominot/ingetrazo-render-studio/releases/download/v0.30.1/render_studio-0.30.1.zip",
+   "sha256": "1ae6bfd3505e0d1e556106975c546df9d631e3d0463562731d7501baf172a736",
    "ingetrazo": "0.6.2.1",
    "tags": [
     "rendering",
@@ -3923,7 +3923,7 @@
    },
    "reviewed": false,
    "added_at": "2026-11-22T23:34Z",
-   "updated_at": "2026-12-01T20:46Z",
+   "updated_at": "2026-12-03T17:39Z",
    "screenshot_sha": "017dedafa913d69a",
    "thumb": "render_studio.webp"
   },
