@@ -1,6 +1,6 @@
 {
  "format": 1,
- "generated": "2026-12-03T17:44Z",
+ "generated": "2026-12-06T20:32Z",
  "tags": [
   "analysis",
   "architecture",
@@ -358,13 +358,13 @@
   },
   {
    "id": "scenes_play",
-   "version": "0.2.1",
+   "version": "0.2.2",
    "author": "G. Andreotti",
    "author_url": "https://github.com/joejivaros",
    "license": "GPL-3.0-or-later",
    "repository": "https://github.com/joejivaros/Plugin",
-   "download": "https://github.com/joejivaros/Plugin/releases/download/scenes_play-v0.2.1/scenes_play-v0.2.1.zip",
-   "sha256": "ea4e52579dc1ccdaf5b3f25ad264cd6fdd3daf457b2b4927f73eb36e7cb81cdb",
+   "download": "https://github.com/joejivaros/Plugin/releases/download/scenes_play-v0.2.2/scenes_play-v0.2.2.zip",
+   "sha256": "75d3dc4c61dca30271923243c8b4f12b77ce64bf1d2840a81122f493aeb08690",
    "ingetrazo": "0.5.8",
    "tags": [
     "rendering",
@@ -384,7 +384,7 @@
    },
    "reviewed": false,
    "added_at": "2026-10-16T19:37Z",
-   "updated_at": "2026-10-16T19:37Z",
+   "updated_at": "2026-12-06T20:32Z",
    "screenshot_sha": "08393acd8d6316c0",
    "thumb": "scenes_play.webp"
   },
@@ -420,13 +420,13 @@
   },
   {
    "id": "plugins_toolbar",
-   "version": "1.27",
+   "version": "1.28",
    "author": "Phillip Edwards (Eddy)",
    "author_url": "https://github.com/eddy-99",
    "license": "GPL-3.0-or-later",
    "repository": "https://github.com/eddy-99/eddys-3d-plugins-ingetrazo",
-   "download": "https://raw.githubusercontent.com/eddy-99/eddys-3d-plugins-ingetrazo/14c026902ad99eb4cce278f8ab5928305748af7e/plugins/3D_Eddys/ed3d_plugins_toolbar.py",
-   "sha256": "650a306d3ab051909a37985c4b2a2c76e182fe92d50c897ec2e64164d16615c5",
+   "download": "https://raw.githubusercontent.com/eddy-99/eddys-3d-plugins-ingetrazo/0361209f0dfd3a00ddef4dbe56613461e31cfac3/plugins/3D_Eddys/ed3d_plugins_toolbar.py",
+   "sha256": "03f61c2a963c5e0dbdb12587fa65b7e02f4f3e4493b1b0265313640f3bd1aa6d",
    "ingetrazo": "0.5.11",
    "tags": [
     "productivity"
@@ -444,7 +444,7 @@
    },
    "reviewed": false,
    "added_at": "2026-11-01T14:54Z",
-   "updated_at": "2026-12-03T17:43Z",
+   "updated_at": "2026-12-06T20:31Z",
    "screenshot_sha": "f8ac91d11b01ea0b",
    "thumb": "plugins_toolbar.webp"
   },
@@ -516,6 +516,37 @@
    "updated_at": "2026-10-08T15:41Z",
    "screenshot_sha": "7b92d82f9b49aca2",
    "thumb": "igz_toolbars.webp"
+  },
+  {
+   "id": "igz_path_sweep",
+   "version": "1.0.0",
+   "author": "Ezequiel M. Rezende",
+   "author_url": "https://github.com/em-rezende",
+   "license": "GPL-3.0-or-later",
+   "repository": "https://github.com/em-rezende/Ingetrazo-igz-path-sweep",
+   "download": "https://github.com/em-rezende/Ingetrazo-igz-path-sweep/releases/download/v1.0.0/igz_path_sweep-v1.0.0.zip",
+   "sha256": "783c3fd922440cd7976eb96975131c1e9d98f2c8641dd7f3deee254f44f0bb3f",
+   "ingetrazo": "0.6.4.2",
+   "tags": [
+    "architecture",
+    "drawing"
+   ],
+   "screenshot": "igz_path_sweep.png",
+   "name": {
+    "en": "Path Sweep — pipes and ducts along edges",
+    "es": "Barrido por camino — tubos y conductos",
+    "pt": "Varredura por caminho — tubos e dutos"
+   },
+   "summary": {
+    "en": "Sweeps constant or tapered circular pipes and polygonal ducts along chains of connected edges: start/end diameters, inner wall, mitered bends, optional group and layer.",
+    "es": "Barre tubos circulares y conductos poligonales, constantes o cónicos, a lo largo de cadenas de aristas conectadas: diámetros de inicio y fin, pared interior, quiebres en inglete, grupo y capa opcionales.",
+    "pt": "Varre tubos circulares e dutos poligonais, constantes ou cônicos, ao longo de cadeias de arestas conectadas: diâmetros de início e fim, parede interna, cantos em meia-esquadria, grupo e camada opcionais."
+   },
+   "reviewed": false,
+   "added_at": "2026-12-06T20:31Z",
+   "updated_at": "2026-12-06T20:31Z",
+   "screenshot_sha": "c19d89ab59fbc096",
+   "thumb": "igz_path_sweep.webp"
   },
   {
    "id": "blackfox_3d_inspector",
@@ -657,13 +688,13 @@
   },
   {
    "id": "notepad",
-   "version": "1.2",
+   "version": "1.3",
    "author": "Phillip Edwards (Eddy)",
    "author_url": "https://github.com/eddy-99",
    "license": "GPL-3.0-or-later",
    "repository": "https://github.com/eddy-99/eddys-3d-plugins-ingetrazo",
-   "download": "https://raw.githubusercontent.com/eddy-99/eddys-3d-plugins-ingetrazo/37e88b091ec60d8ad9060097229fb598b37f5cd4/plugins/3D_Eddys/ed3d_notepad.py",
-   "sha256": "946656ac9524b6504339a78f72fec95613fdba449fa975b6f4992a304ea005c5",
+   "download": "https://raw.githubusercontent.com/eddy-99/eddys-3d-plugins-ingetrazo/0361209f0dfd3a00ddef4dbe56613461e31cfac3/plugins/3D_Eddys/ed3d_notepad.py",
+   "sha256": "392e2d744b183b3f518271d2bd1e92f8523c07c75fddb19afbc9e367166e06f4",
    "ingetrazo": "0.5.11",
    "tags": [
     "productivity"
@@ -681,19 +712,19 @@
    },
    "reviewed": false,
    "added_at": "2026-11-01T14:54Z",
-   "updated_at": "2026-11-19T20:48Z",
+   "updated_at": "2026-12-06T20:31Z",
    "screenshot_sha": "d676b268b66f49e9",
    "thumb": "notepad.webp"
   },
   {
    "id": "centre_finder",
-   "version": "1.1",
+   "version": "1.2",
    "author": "Phillip Edwards (Eddy)",
    "author_url": "https://github.com/eddy-99",
    "license": "GPL-3.0-or-later",
    "repository": "https://github.com/eddy-99/eddys-3d-plugins-ingetrazo",
-   "download": "https://raw.githubusercontent.com/eddy-99/eddys-3d-plugins-ingetrazo/37e88b091ec60d8ad9060097229fb598b37f5cd4/plugins/3D_Eddys/ed3d_centre_finder.py",
-   "sha256": "2c268b23bbbee602f8a08844650068d24f116a8f7bf5d02db91f564ee47d225f",
+   "download": "https://raw.githubusercontent.com/eddy-99/eddys-3d-plugins-ingetrazo/0361209f0dfd3a00ddef4dbe56613461e31cfac3/plugins/3D_Eddys/ed3d_centre_finder.py",
+   "sha256": "58960d07a299bc57e00b814640ce1b48b797e4729a5ac4dce63d923eb71c0757",
    "ingetrazo": "0.5.11",
    "tags": [
     "drawing",
@@ -712,7 +743,7 @@
    },
    "reviewed": false,
    "added_at": "2026-11-01T17:48Z",
-   "updated_at": "2026-11-19T20:39Z",
+   "updated_at": "2026-12-06T20:30Z",
    "screenshot_sha": "cbfac86dec65b8f5",
    "thumb": "centre_finder.webp"
   },
@@ -723,12 +754,13 @@
    "author_url": "https://github.com/eddy-99",
    "license": "GPL-3.0-or-later",
    "repository": "https://github.com/eddy-99/eddys-3d-plugins-ingetrazo",
-   "download": "https://raw.githubusercontent.com/eddy-99/eddys-3d-plugins-ingetrazo/e19ac2a013e90f4be632f1c82700efad2891dcc1/plugins/3D_Eddys/ed3d_update_checker.py",
+   "download": "https://raw.githubusercontent.com/eddy-99/eddys-3d-plugins-ingetrazo/0361209f0dfd3a00ddef4dbe56613461e31cfac3/plugins/3D_Eddys/ed3d_update_checker.py",
    "sha256": "9430662b7be70282e18880516def21aab98e12e6ee4a0325f014fa1ce22a20d4",
    "ingetrazo": "0.5.11",
    "tags": [
     "productivity"
    ],
+   "screenshot": "ed3d_update_checker.webp",
    "name": {
     "es": "Buscar actualizaciones 3D",
     "en": "3D Check for Updates",
@@ -741,17 +773,19 @@
    },
    "reviewed": false,
    "added_at": "2026-11-22T23:34Z",
-   "updated_at": "2026-11-22T23:34Z"
+   "updated_at": "2026-11-22T23:34Z",
+   "screenshot_sha": "da8f9ea1185e2e8e",
+   "thumb": "ed3d_update_checker.webp"
   },
   {
    "id": "find_replace",
-   "version": "1.1",
+   "version": "1.2",
    "author": "Phillip Edwards (Eddy)",
    "author_url": "https://github.com/eddy-99",
    "license": "GPL-3.0-or-later",
    "repository": "https://github.com/eddy-99/eddys-3d-plugins-ingetrazo",
-   "download": "https://raw.githubusercontent.com/eddy-99/eddys-3d-plugins-ingetrazo/37e88b091ec60d8ad9060097229fb598b37f5cd4/plugins/3D_Eddys/ed3d_find_replace.py",
-   "sha256": "17ab8788bd59663c47c5321dcc741fc9a786587643d9b6079e63b373703724ac",
+   "download": "https://raw.githubusercontent.com/eddy-99/eddys-3d-plugins-ingetrazo/0361209f0dfd3a00ddef4dbe56613461e31cfac3/plugins/3D_Eddys/ed3d_find_replace.py",
+   "sha256": "d0dca4a51fd57c280a0c02a3a924e400f561136c506c8792973eba5397874477",
    "ingetrazo": "0.5.11",
    "tags": [
     "productivity",
@@ -770,7 +804,7 @@
    },
    "reviewed": false,
    "added_at": "2026-11-08T12:36Z",
-   "updated_at": "2026-11-19T20:45Z",
+   "updated_at": "2026-12-06T20:30Z",
    "screenshot_sha": "bd26f1a5d2c660d6",
    "thumb": "find_replace.webp"
   },
@@ -849,7 +883,7 @@
    "author_url": "https://github.com/eddy-99",
    "license": "GPL-3.0-or-later",
    "repository": "https://github.com/eddy-99/eddys-3d-plugins-ingetrazo",
-   "download": "https://raw.githubusercontent.com/eddy-99/eddys-3d-plugins-ingetrazo/38775dfb6ea25fcc565f7e3d3c3d507a27417899/plugins/3D_Eddys/ed3d_gutters_downpipes.py",
+   "download": "https://raw.githubusercontent.com/eddy-99/eddys-3d-plugins-ingetrazo/0361209f0dfd3a00ddef4dbe56613461e31cfac3/plugins/3D_Eddys/ed3d_gutters_downpipes.py",
    "sha256": "ea172443eb4a7ed9d242908153a357063e65e79f4ba62067ee4fb1f737ca9e7e",
    "ingetrazo": "0.5.11",
    "tags": [
@@ -869,7 +903,7 @@
    "reviewed": false,
    "added_at": "2026-11-01T14:54Z",
    "updated_at": "2026-11-28T11:11Z",
-   "screenshot_sha": "284fa7deb20f0bda",
+   "screenshot_sha": "ce543dc2da605cf9",
    "thumb": "gutters_downpipes.webp"
   },
   {
@@ -978,7 +1012,7 @@
    "author_url": "https://github.com/eddy-99",
    "license": "GPL-3.0-or-later",
    "repository": "https://github.com/eddy-99/eddys-3d-plugins-ingetrazo",
-   "download": "https://raw.githubusercontent.com/eddy-99/eddys-3d-plugins-ingetrazo/37e88b091ec60d8ad9060097229fb598b37f5cd4/plugins/3D_Eddys/ed3d_corrugated_iron.py",
+   "download": "https://raw.githubusercontent.com/eddy-99/eddys-3d-plugins-ingetrazo/0361209f0dfd3a00ddef4dbe56613461e31cfac3/plugins/3D_Eddys/ed3d_corrugated_iron.py",
    "sha256": "7345d95789297f0f9f1de8bbcc7bbf59b19a5c22e73452f727f4e9db27c86d27",
    "ingetrazo": "0.5.11",
    "tags": [
@@ -999,7 +1033,7 @@
    "reviewed": false,
    "added_at": "2026-11-01T17:47Z",
    "updated_at": "2026-11-19T20:42Z",
-   "screenshot_sha": "2821b16349d0bc40",
+   "screenshot_sha": "ad1740c3f1bd72f8",
    "thumb": "corrugated_iron.webp"
   },
   {
@@ -1009,7 +1043,7 @@
    "author_url": "https://github.com/eddy-99",
    "license": "GPL-3.0-or-later",
    "repository": "https://github.com/eddy-99/eddys-3d-plugins-ingetrazo",
-   "download": "https://raw.githubusercontent.com/eddy-99/eddys-3d-plugins-ingetrazo/38775dfb6ea25fcc565f7e3d3c3d507a27417899/plugins/3D_Eddys/ed3d_chimneys.py",
+   "download": "https://raw.githubusercontent.com/eddy-99/eddys-3d-plugins-ingetrazo/0361209f0dfd3a00ddef4dbe56613461e31cfac3/plugins/3D_Eddys/ed3d_chimneys.py",
    "sha256": "f361f8f860dbca5a1cc4eba154fed6bb874560ab5771482edd4775fbd1290a8e",
    "ingetrazo": "0.5.11",
    "tags": [
@@ -1030,18 +1064,54 @@
    "reviewed": false,
    "added_at": "2026-11-01T17:48Z",
    "updated_at": "2026-11-28T11:10Z",
-   "screenshot_sha": "7215cd0a7e0a7550",
+   "screenshot_sha": "d478ce64ad9f003a",
    "thumb": "chimneys.webp"
   },
   {
+   "id": "igz_dynamic_sky",
+   "version": "1.0.0",
+   "author": "Ezequiel M. Rezende",
+   "author_url": "https://github.com/em-rezende",
+   "license": "GPL-3.0-or-later",
+   "repository": "https://github.com/em-rezende/Ingetrazo-igz-dynamic_sky",
+   "download": "https://github.com/em-rezende/Ingetrazo-igz-dynamic_sky/releases/download/v1.0.0/igz_dynamic_sky-1.0.0.zip",
+   "sha256": "1f40a16c253d46150f368f3e97b65d7b19b7010072aeaf267bab715ad92064ea",
+   "ingetrazo": "0.6.3.2",
+   "screenshot": "igz_dynamic_sky.png",
+   "tags": [
+    "rendering",
+    "architecture"
+   ],
+   "name": {
+    "es": "Cielo Dinámico",
+    "en": "Dynamic Sky",
+    "pt": "Céu Dinâmico"
+   },
+   "summary": {
+    "es": "Cielo y suelo por hora del día, con temperatura de color Kelvin y modelos CIE (claro y cubierto), más un degradado propio de dos colores aplicado al estilo de la vista.",
+    "en": "Time-of-day sky and ground presets with Kelvin colour temperature and CIE clear/overcast models, plus a custom two-colour gradient applied to the viewport style.",
+    "pt": "Céu e solo por hora do dia, com temperatura de cor Kelvin e modelos CIE (claro e nublado), mais um degradado próprio de duas cores aplicado ao estilo da viewport."
+   },
+   "description": {
+    "es": "Ajusta el cielo y el suelo de la vista desde un panel lateral acoplable: presets por hora (amanecer, mañana, mediodía, tarde, atardecer y noche) o una hora HH:MM convertida a temperatura de color correlacionada (2000 K–9000 K), modelos CIE de cielo claro y cubierto, y un degradado personalizado con colores propios de cenit y horizonte. El cielo puede ser sólido, degradado o ninguno; el suelo puede modularse con las horas de luz o aplicarse en un color fijo de referencia. Con «Update style» activo, los cambios incrementan la versión de la escena para que el viewport los repinte, y el panel muestra una vista previa en vivo del degradado, la hora y la temperatura.",
+    "en": "Sets the viewport sky and ground from a dockable side panel: time-of-day presets (dawn, morning, noon, afternoon, dusk and night) or a custom HH:MM time converted to correlated colour temperature (2000 K–9000 K), CIE clear-sky and overcast-sky models, and a custom gradient with your own zenith and horizon colours. The sky can be solid, a gradient or none; the ground can follow daylight hours or be applied as a fixed reference colour. With «Update style» on, every change bumps the scene version so the viewport repaints, and the panel shows a live preview of the gradient, the time and the temperature.",
+    "pt": "Ajusta o céu e o solo da viewport a partir de um painel lateral acoplável: presets por hora (amanhecer, manhã, meio-dia, tarde, entardecer e noite) ou uma hora HH:MM convertida em temperatura de cor correlacionada (2000 K–9000 K), modelos CIE de céu claro e nublado, e um degradado próprio com cores de zênite e horizonte. O céu pode ser sólido, degradado ou nenhum; o solo pode acompanhar as horas de luz ou ser aplicado numa cor de referência fixa. Com «Update style» ligado, cada mudança incrementa a versão da cena para a viewport repintar, e o painel mostra uma prévia ao vivo do degradado, da hora e da temperatura."
+   },
+   "reviewed": false,
+   "added_at": "2026-12-06T20:32Z",
+   "updated_at": "2026-12-06T20:32Z",
+   "screenshot_sha": "419f1078018d49ef",
+   "thumb": "igz_dynamic_sky.webp"
+  },
+  {
    "id": "place_along",
-   "version": "1.2",
+   "version": "1.3",
    "author": "Phillip Edwards (Eddy)",
    "author_url": "https://github.com/eddy-99",
    "license": "GPL-3.0-or-later",
    "repository": "https://github.com/eddy-99/eddys-3d-plugins-ingetrazo",
-   "download": "https://raw.githubusercontent.com/eddy-99/eddys-3d-plugins-ingetrazo/37e88b091ec60d8ad9060097229fb598b37f5cd4/plugins/3D_Eddys/ed3d_place_along.py",
-   "sha256": "ed61f3b8e5c7fc0012a8bf725c7d9fae180b600f9de82bd522bd6aafe02bfdb4",
+   "download": "https://raw.githubusercontent.com/eddy-99/eddys-3d-plugins-ingetrazo/0361209f0dfd3a00ddef4dbe56613461e31cfac3/plugins/3D_Eddys/ed3d_place_along.py",
+   "sha256": "b9295f0db9e9fff2ee0acf5ffeaaee2910eecc30f6a5cd800bb625928adbb287",
    "ingetrazo": "0.5.11",
    "tags": [
     "fabrication",
@@ -1060,7 +1130,7 @@
    },
    "reviewed": false,
    "added_at": "2026-11-08T12:36Z",
-   "updated_at": "2026-11-19T20:49Z",
+   "updated_at": "2026-12-06T20:31Z",
    "screenshot_sha": "de806616afac5a2d",
    "thumb": "place_along.webp"
   },
@@ -1535,14 +1605,14 @@
   },
   {
    "id": "divide_points",
-   "version": "0.2.2",
+   "version": "0.2.3",
    "author": "G. Andreotti",
    "author_url": "https://github.com/joejivaros",
    "license": "GPL-3.0-or-later",
    "repository": "https://github.com/joejivaros/Plugin",
    "screenshot": "divide_points.png",
-   "download": "https://github.com/joejivaros/Plugin/releases/download/divide_points-v0.2.2/divide_points-v0.2.2.zip",
-   "sha256": "0977be7c85df33c39330e41c2018cf69b556cc45d01e10619f3a30e71d1fce28",
+   "download": "https://github.com/joejivaros/Plugin/releases/download/divide_points-v0.2.3/divide_points-v0.2.3.zip",
+   "sha256": "0e1c43a389d257d6ec57aaee0efa4adcf5d4122a6f35b4b7661c07496f769f5e",
    "ingetrazo": "0.5.7",
    "tags": [
     "drawing",
@@ -1560,7 +1630,7 @@
    },
    "reviewed": false,
    "added_at": "2026-10-13T22:15Z",
-   "updated_at": "2026-10-26T19:18Z",
+   "updated_at": "2026-12-06T20:32Z",
    "screenshot_sha": "9904a72d55914fea",
    "thumb": "divide_points.webp"
   },
@@ -1594,6 +1664,36 @@
    "updated_at": "2026-11-01T18:43Z",
    "screenshot_sha": "2d56a1400283c690",
    "thumb": "node_editor.webp"
+  },
+  {
+   "id": "ed3d_joint_push_pull",
+   "version": "1.0",
+   "author": "Phillip Edwards (Eddy)",
+   "author_url": "https://github.com/eddy-99",
+   "license": "GPL-3.0-or-later",
+   "repository": "https://github.com/eddy-99/eddys-3d-plugins-ingetrazo",
+   "download": "https://raw.githubusercontent.com/eddy-99/eddys-3d-plugins-ingetrazo/0361209f0dfd3a00ddef4dbe56613461e31cfac3/plugins/3D_Eddys/ed3d_joint_push_pull.py",
+   "sha256": "d8414cdfa7a1cdf17bcf48b16c000f4887d797e7a7e819ce9613fdf9ef6d4921",
+   "ingetrazo": "0.5.11",
+   "tags": [
+    "drawing"
+   ],
+   "screenshot": "ed3d_joint_push_pull.webp",
+   "name": {
+    "es": "Empujar/tirar y escalar 3D",
+    "en": "3D Push Pull / Scale",
+    "pt": "Empurrar/puxar e escalar 3D"
+   },
+   "summary": {
+    "es": "Engrosa superficies curvas o agranda formas con el ratón (un cilindro sigue siendo un cilindro), o escala una forma entera a una medida exacta o un porcentaje. Con Deshacer.",
+    "en": "Thicken curved surfaces or grow shapes with the mouse (a cylinder stays a cylinder), or scale a whole shape to an exact size or percentage. With Undo.",
+    "pt": "Engrossa superfícies curvas ou aumenta formas com o rato (um cilindro continua cilindro), ou escala uma forma inteira a uma medida exata ou percentagem. Com Desfazer."
+   },
+   "reviewed": false,
+   "added_at": "2026-12-06T20:30Z",
+   "updated_at": "2026-12-06T20:30Z",
+   "screenshot_sha": "0b6edbd34ae4034f",
+   "thumb": "ed3d_joint_push_pull.webp"
   },
   {
    "id": "quick_links",
@@ -1632,7 +1732,7 @@
    "author_url": "https://github.com/eddy-99",
    "license": "GPL-3.0-or-later",
    "repository": "https://github.com/eddy-99/eddys-3d-plugins-ingetrazo",
-   "download": "https://raw.githubusercontent.com/eddy-99/eddys-3d-plugins-ingetrazo/85e931a17e1a9c4fa6f4a9a1c2d565d6a87b0e8f/plugins/3D_Eddys/ed3d_wrap.py",
+   "download": "https://raw.githubusercontent.com/eddy-99/eddys-3d-plugins-ingetrazo/0361209f0dfd3a00ddef4dbe56613461e31cfac3/plugins/3D_Eddys/ed3d_wrap.py",
    "sha256": "0e6f8a33ab53bf9947e1737b1cc84abb77a26c67ace29cec9f13624a97bd9a0a",
    "ingetrazo": "0.5.11",
    "tags": [
@@ -1653,7 +1753,7 @@
    "reviewed": false,
    "added_at": "2026-11-01T14:54Z",
    "updated_at": "2026-11-19T08:24Z",
-   "screenshot_sha": "cec68df5dc397731",
+   "screenshot_sha": "b92f0c2aed2d47d2",
    "thumb": "wrap.webp"
   },
   {
@@ -1780,13 +1880,13 @@
   },
   {
    "id": "scale_converter",
-   "version": "1.9",
+   "version": "1.10",
    "author": "Phillip Edwards (Eddy)",
    "author_url": "https://github.com/eddy-99",
    "license": "GPL-3.0-or-later",
    "repository": "https://github.com/eddy-99/eddys-3d-plugins-ingetrazo",
-   "download": "https://raw.githubusercontent.com/eddy-99/eddys-3d-plugins-ingetrazo/db906292de553144eb2acbc48df6a8aa95e2b897/plugins/3D_Eddys/ed3d_scale_converter.py",
-   "sha256": "2c67c1e8ce62ba57687658fe54887ecd11567115717f46d6d5e234d1444e4a6a",
+   "download": "https://raw.githubusercontent.com/eddy-99/eddys-3d-plugins-ingetrazo/0361209f0dfd3a00ddef4dbe56613461e31cfac3/plugins/3D_Eddys/ed3d_scale_converter.py",
+   "sha256": "2265763ee0494415b74fb94fca65307d14a6403b0dbc30e651dfd8726126b4be",
    "ingetrazo": "0.5.11",
    "tags": [
     "productivity"
@@ -1804,7 +1904,7 @@
    },
    "reviewed": false,
    "added_at": "2026-11-01T14:54Z",
-   "updated_at": "2026-11-29T09:28Z",
+   "updated_at": "2026-12-06T20:31Z",
    "screenshot_sha": "b087d056d62bc95a",
    "thumb": "scale_converter.webp"
   },
@@ -2044,13 +2144,13 @@
   },
   {
    "id": "blend",
-   "version": "1.1",
+   "version": "1.2",
    "author": "Phillip Edwards (Eddy)",
    "author_url": "https://github.com/eddy-99",
    "license": "GPL-3.0-or-later",
    "repository": "https://github.com/eddy-99/eddys-3d-plugins-ingetrazo",
-   "download": "https://raw.githubusercontent.com/eddy-99/eddys-3d-plugins-ingetrazo/37e88b091ec60d8ad9060097229fb598b37f5cd4/plugins/3D_Eddys/ed3d_blend.py",
-   "sha256": "ae6191af7ebf0fc83aba03d9e3a0329cb5f832044efcbd203b1b753d2fcd2f44",
+   "download": "https://raw.githubusercontent.com/eddy-99/eddys-3d-plugins-ingetrazo/0361209f0dfd3a00ddef4dbe56613461e31cfac3/plugins/3D_Eddys/ed3d_blend.py",
+   "sha256": "e4a6735b3837a5f37305f3e6205724f81f5c08c60ac3ae23476c8805972be837",
    "ingetrazo": "0.5.11",
    "tags": [
     "drawing",
@@ -2069,7 +2169,7 @@
    },
    "reviewed": false,
    "added_at": "2026-11-12T15:21Z",
-   "updated_at": "2026-11-19T20:38Z",
+   "updated_at": "2026-12-06T20:30Z",
    "screenshot_sha": "a8845d282fb397e5",
    "thumb": "blend.webp"
   },
@@ -2164,6 +2264,37 @@
    "updated_at": "2026-11-01T15:28Z",
    "screenshot_sha": "50cdcb7f5eea91ce",
    "thumb": "go_shx_stroke_text.webp"
+  },
+  {
+   "id": "ed3d_farm_industrial",
+   "version": "1.0",
+   "author": "Phillip Edwards (Eddy)",
+   "author_url": "https://github.com/eddy-99",
+   "license": "GPL-3.0-or-later",
+   "repository": "https://github.com/eddy-99/eddys-3d-plugins-ingetrazo",
+   "download": "https://raw.githubusercontent.com/eddy-99/eddys-3d-plugins-ingetrazo/0361209f0dfd3a00ddef4dbe56613461e31cfac3/plugins/3D_Eddys/ed3d_farm_industrial.py",
+   "sha256": "7411d255978d95649e071138c6816fa0f7cc5c9514856113104ae44024d8db9b",
+   "ingetrazo": "0.5.11",
+   "tags": [
+    "architecture",
+    "fabrication"
+   ],
+   "screenshot": "ed3d_farm_industrial.webp",
+   "name": {
+    "es": "Granjas e industria 3D",
+    "en": "3D Farm & Industrial",
+    "pt": "Quintas e indústria 3D"
+   },
+   "summary": {
+    "es": "Graneros holandeses, cobertizos, naves Nissen, tejados en diente de sierra y naves industriales, con rejillas y ventanas transparentes, puertas sueltas y cada pieza plana para imprimir.",
+    "en": "Dutch barns, cart sheds, lean-tos, Nissen huts, north-light sheds and factory units, with see-through louvres and windows, separate doors and every piece flat for printing.",
+    "pt": "Celeiros holandeses, alpendres, cabanas Nissen, telhados em dente de serra e pavilhões industriais, com grelhas e janelas transparentes, portas soltas e cada peça plana para imprimir."
+   },
+   "reviewed": false,
+   "added_at": "2026-12-06T20:30Z",
+   "updated_at": "2026-12-06T20:30Z",
+   "screenshot_sha": "0431fa7a80cc3faa",
+   "thumb": "ed3d_farm_industrial.webp"
   },
   {
    "id": "gumball",
@@ -2264,7 +2395,7 @@
    "author_url": "https://github.com/eddy-99",
    "license": "GPL-3.0-or-later",
    "repository": "https://github.com/eddy-99/eddys-3d-plugins-ingetrazo",
-   "download": "https://raw.githubusercontent.com/eddy-99/eddys-3d-plugins-ingetrazo/0615378af10738e6477f99f0b21b240825540694/plugins/3D_Eddys/ed3d_openings.py",
+   "download": "https://raw.githubusercontent.com/eddy-99/eddys-3d-plugins-ingetrazo/0361209f0dfd3a00ddef4dbe56613461e31cfac3/plugins/3D_Eddys/ed3d_openings.py",
    "sha256": "a3c31cd534ea9c558797d78598ff2a3cb965a7e1268e68c161146d8131e38ddd",
    "ingetrazo": "0.5.11",
    "tags": [
@@ -2285,7 +2416,7 @@
    "reviewed": false,
    "added_at": "2026-11-16T15:08Z",
    "updated_at": "2026-12-01T18:49Z",
-   "screenshot_sha": "dad6cee690d36cbe",
+   "screenshot_sha": "73a14c9884cb5074",
    "thumb": "ed3d_openings.webp"
   },
   {
@@ -2295,7 +2426,7 @@
    "author_url": "https://github.com/eddy-99",
    "license": "GPL-3.0-or-later",
    "repository": "https://github.com/eddy-99/eddys-3d-plugins-ingetrazo",
-   "download": "https://raw.githubusercontent.com/eddy-99/eddys-3d-plugins-ingetrazo/c436a2412fef61edac7c70cc2a0f152d4c97acee/plugins/3D_Eddys/ed3d_better_icons.py",
+   "download": "https://raw.githubusercontent.com/eddy-99/eddys-3d-plugins-ingetrazo/0361209f0dfd3a00ddef4dbe56613461e31cfac3/plugins/3D_Eddys/ed3d_better_icons.py",
    "sha256": "1706f8d2dd6688febd59372761cba7236ac22b45d2325aa984b3db20a25c7380",
    "ingetrazo": "0.5.11",
    "tags": [
@@ -2315,7 +2446,7 @@
    "reviewed": false,
    "added_at": "2026-11-01T17:47Z",
    "updated_at": "2026-11-21T16:05Z",
-   "screenshot_sha": "d82922117731e5c5",
+   "screenshot_sha": "f9fcc87012b833a9",
    "thumb": "better_icons.webp"
   },
   {
@@ -2892,13 +3023,13 @@
   },
   {
    "id": "cleaning",
-   "version": "0.1.2",
+   "version": "0.1.3",
    "author": "G. Andreotti",
    "author_url": "https://github.com/joejivaros",
    "license": "GPL-3.0-or-later",
    "repository": "https://github.com/joejivaros/Plugin",
-   "download": "https://github.com/joejivaros/Plugin/releases/download/cleaning-v0.1.2/cleaning-v0.1.2.zip",
-   "sha256": "fb3c939e8dd38926d69954354be86672664a4270d5382fcfd0d61dfe586b10c2",
+   "download": "https://github.com/joejivaros/Plugin/releases/download/cleaning-v0.1.3/cleaning-v0.1.3.zip",
+   "sha256": "21fd560002249e372de1a4a47145f702200dffc7193f8119f58b1d82833b08fe",
    "ingetrazo": "0.5.9",
    "tags": [
     "productivity",
@@ -2917,7 +3048,7 @@
    },
    "reviewed": false,
    "added_at": "2026-10-21T20:30Z",
-   "updated_at": "2026-10-26T19:18Z",
+   "updated_at": "2026-12-06T20:32Z",
    "screenshot_sha": "32b2cd29eb437c01",
    "thumb": "cleaning.webp"
   },
@@ -3230,6 +3361,39 @@
    "thumb": "motion.webp"
   },
   {
+   "id": "igz_moverot",
+   "version": "1.0.0",
+   "author": "Ezequiel M. Rezende",
+   "author_url": "https://github.com/em-rezende",
+   "license": "GPL-3.0-or-later",
+   "repository": "https://github.com/em-rezende/Ingetrazo-igz-moverot",
+   "download": "https://github.com/em-rezende/Ingetrazo-igz-moverot/releases/download/v1.0.0/igz_moverot-v1.0.0.zip",
+   "sha256": "1e179a3000f90b1e580df5e43d33908082bc9de21d45c72c10acce1815e15304",
+   "ingetrazo": "0.6.4",
+   "tags": [
+    "productivity"
+   ],
+   "screenshot": "igz_moverot.png",
+   "name": {
+    "es": "Mover y rotar",
+    "en": "Move Rotate",
+    "pt": "Mover e rotar"
+   },
+   "summary": {
+    "es": "Movimiento direccional de precisión, duplicación, deslizamiento por eje, caída vertical y rotación rígida por cuaterniones para uno o varios grupos, cada acción como un paso de deshacer nativo.",
+    "en": "Precision directional move, duplication, axis slide, vertical drop and rigid quaternion rotation for one or many selected groups and components, each action a native undo step.",
+    "pt": "Movimentação direcional de precisão, duplicação, deslizamento por eixo, queda vertical e rotação rígida por quatérnios para um ou vários grupos, cada ação como um passo de desfazer nativo."
+   },
+   "description": {
+    "en": "A floating, non-modal dialog for IngeTrazo that moves, duplicates, slides and drops one or many selected groups or component instances along X, Y and Z, and rotates them rigidly about X, Y or Z.\n\n- 8-way planar and vertical nudge by a custom step (Dist), plus the diagonals NW/NE/SW/SE.\n- Duplicate on move with Ctrl; slide strictly along an axis with Shift.\n- Move the whole selection so its combined bounding-box minimum lands on (0, 0, 0), or drop each group onto Z = 0.\n- CCW/CW rotation by a custom angle (Deg) around each group's bounding-box centre, random rotation within [-Deg, +Deg], and a Reset that restores orientation with the inverse quaternion.\n- Multi-selection is preserved via CompoundCommand; every operation is one native Undo/Redo step.\n- Optional keyboard arrow capture (arrow keys, PgUp/PgDn) with Ctrl (copy) and Shift (slide); Esc returns focus to the viewport.\n- Remembers toolbar position/visibility and the Dist/Deg/axis values via QSettings; themed SVG icons and localized strings (en, pt-BR, es, de, fr, it, zh)."
+   },
+   "reviewed": false,
+   "added_at": "2026-12-06T20:32Z",
+   "updated_at": "2026-12-06T20:32Z",
+   "screenshot_sha": "47a1cfca14a9a0fd",
+   "thumb": "igz_moverot.webp"
+  },
+  {
    "id": "ingetrazo_multiview",
    "version": "1.0.6",
    "author": "aashishzharbade-arch",
@@ -3352,16 +3516,18 @@
   },
   {
    "id": "myhouse",
-   "version": "1.5",
+   "version": "1.6",
    "author": "Dario Ilardi",
    "author_url": "https://github.com/darioila",
    "license": "GPL-3.0-or-later",
    "repository": "https://github.com/darioila/myHouse",
-   "download": "https://github.com/darioila/myHouse/releases/download/v1.5/myhouse.zip",
-   "sha256": "a534b97f72b3fcd1f13115690e90a6f0fef8c20bb27f83c85596c5590d0dc2b6",
+   "download": "https://github.com/darioila/myHouse/releases/download/v1.6/myhouse.zip",
+   "sha256": "5c6212a307e39e893a212a2bcd4c0eec9ea7e36c3bc43ed861857bea791357cd",
    "ingetrazo": "0.5.11",
    "tags": [
-    "architecture"
+    "architecture",
+    "terrain",
+    "bim"
    ],
    "screenshot": "myhouse.png",
    "name": {
@@ -3369,24 +3535,24 @@
     "en": "MyHouse"
    },
    "summary": {
-    "es": "Herramientas de modelado arquitectónico para IngeTrazo: muros, puertas, ventanas, escaleras, rampas, losas, techos, vigas, columnas y barandas en una barra propia.",
-    "en": "Architectural modeling tools for IngeTrazo: walls, doors, windows, stairs, ramps, floor slabs, roofs, beams, columns, and railings, all in a dedicated toolbar."
+    "es": "Herramientas de modelado arquitectónico: plantas, datos IFC, muros, losas, puertas, ventanas, escaleras, rampas, techos, vigas, columnas, barandillas, terreno (excavaciones, terrazas, carreteras) y niveles de elevación reales.",
+    "en": "Architectural modeling tools: story settings, schedules, IFC data, walls, slabs, doors, windows, stairs, ramps, roofs, beams, columns, arches, railings, foundations, terrain (excavations, terracing, roads) and real elevation levels."
    },
    "reviewed": false,
    "added_at": "2026-11-08T15:13Z",
-   "updated_at": "2026-12-01T20:44Z",
+   "updated_at": "2026-12-06T20:32Z",
    "screenshot_sha": "acc5bce760bbbfb9",
    "thumb": "myhouse.webp"
   },
   {
    "id": "igz_navcube",
-   "version": "1.0.1",
+   "version": "1.1.0",
    "author": "Ezequiel M. Rezende",
    "author_url": "https://github.com/em-rezende",
    "license": "GPL-3.0-or-later",
    "repository": "https://github.com/em-rezende/Ingetrazo-igz-navcube",
-   "download": "https://github.com/em-rezende/Ingetrazo-igz-navcube/releases/download/v1.0.1/igz_navcube-v1.0.1.zip",
-   "sha256": "9c6f6aeb930cb8606351d6250fc36c3519b02542cc64e0288e42aeeb88c991a3",
+   "download": "https://github.com/em-rezende/Ingetrazo-igz-navcube/releases/download/v1.1.0/igz_navcube-v1.1.0.zip",
+   "sha256": "8c0430c3745dd9676700b23b229f2249bcfe42c14f6549e319b4c0d86be7e6d3",
    "ingetrazo": "0.6.2",
    "tags": [
     "drawing",
@@ -3399,14 +3565,14 @@
     "pt": "NavCube · Cubo de navegação"
    },
    "summary": {
-    "es": "Cubo de navegación 3D interactivo sobre el visor: pulsa caras, aristas o esquinas para encuadrar vistas, arrastra la brújula para girar en Z, flechas de órbita, vista inicial y ajustes en vivo.",
-    "en": "Interactive CAD-style navigation cube over the viewport: click faces, edges or corners to snap views, drag the compass to yaw, orbit arrows, Home view and a live settings dialog.",
-    "pt": "Cubo de navegação 3D interativo sobre a viewport: clique em faces, arestas ou vértices para enquadrar vistas, arraste o compasso para girar em Z, setas de órbita, vista inicial e ajustes ao vivo."
+    "es": "Cubo de navegación 3D interactivo: pulsa caras, aristas o esquinas para encuadrar vistas, arrastra la brújula para girar en Z, flechas de órbita, inicio, perspectiva/paralela, estilos visuales y ajustes en vivo.",
+    "en": "Interactive CAD-style navigation cube: click faces, edges or corners to snap views, drag the compass to yaw, orbit arrows, Home, perspective/parallel, visual styles and live settings.",
+    "pt": "Cubo de navegação 3D interativo: clique em faces, arestas ou vértices para enquadrar vistas, arraste a bússola para girar em Z, setas de órbita, início, perspectiva/paralela, estilos visuais e ajustes ao vivo."
    },
    "reviewed": false,
    "added_at": "2026-11-27T17:33Z",
-   "updated_at": "2026-11-27T17:33Z",
-   "screenshot_sha": "2acf01bf72b0b8b6",
+   "updated_at": "2026-12-06T20:32Z",
+   "screenshot_sha": "f885f0ae7063a98c",
    "thumb": "igz_navcube.webp"
   },
   {
@@ -3742,13 +3908,13 @@
   },
   {
    "id": "floor_plan",
-   "version": "1.3",
+   "version": "1.4",
    "author": "Phillip Edwards (Eddy)",
    "author_url": "https://github.com/eddy-99",
    "license": "GPL-3.0-or-later",
    "repository": "https://github.com/eddy-99/eddys-3d-plugins-ingetrazo",
-   "download": "https://raw.githubusercontent.com/eddy-99/eddys-3d-plugins-ingetrazo/38e340bd830c91416a9203d6e6fe4e43131c53e0/plugins/3D_Eddys/ed3d_floor_plan.py",
-   "sha256": "6b71438f88ef7e10e82e344209c7509f4df16036e2a7870d9b202d885b5531df",
+   "download": "https://raw.githubusercontent.com/eddy-99/eddys-3d-plugins-ingetrazo/0361209f0dfd3a00ddef4dbe56613461e31cfac3/plugins/3D_Eddys/ed3d_floor_plan.py",
+   "sha256": "0105f58a1b4f54adc2e617e3751fbd8195a4c69b2e0b1c9ca638f8174c225541",
    "ingetrazo": "0.5.11",
    "tags": [
     "drawing",
@@ -3767,7 +3933,7 @@
    },
    "reviewed": false,
    "added_at": "2026-11-16T05:32Z",
-   "updated_at": "2026-11-25T21:14Z",
+   "updated_at": "2026-12-06T20:31Z",
    "screenshot_sha": "92a5897b5c620f42",
    "thumb": "floor_plan.webp"
   },
@@ -3839,7 +4005,7 @@
    "author_url": "https://github.com/eddy-99",
    "license": "GPL-3.0-or-later",
    "repository": "https://github.com/eddy-99/eddys-3d-plugins-ingetrazo",
-   "download": "https://raw.githubusercontent.com/eddy-99/eddys-3d-plugins-ingetrazo/38775dfb6ea25fcc565f7e3d3c3d507a27417899/plugins/3D_Eddys/ed3d_period_doors.py",
+   "download": "https://raw.githubusercontent.com/eddy-99/eddys-3d-plugins-ingetrazo/0361209f0dfd3a00ddef4dbe56613461e31cfac3/plugins/3D_Eddys/ed3d_period_doors.py",
    "sha256": "a6447a227feb48c4940f18d96142faf4fb58531c4a1b7fcb99082e4c760ce1ef",
    "ingetrazo": "0.5.11",
    "tags": [
@@ -3859,7 +4025,7 @@
    "reviewed": false,
    "added_at": "2026-11-01T14:54Z",
    "updated_at": "2026-11-28T11:13Z",
-   "screenshot_sha": "2401c4f4d6dd44ab",
+   "screenshot_sha": "88767e60c64894c4",
    "thumb": "period_doors.webp"
   },
   {
@@ -3892,6 +4058,36 @@
    "updated_at": "2026-11-16T05:36Z",
    "screenshot_sha": "eabc69bd81f324a6",
    "thumb": "rounded_snap_points.webp"
+  },
+  {
+   "id": "ed3d_round_bevel",
+   "version": "1.0",
+   "author": "Phillip Edwards (Eddy)",
+   "author_url": "https://github.com/eddy-99",
+   "license": "GPL-3.0-or-later",
+   "repository": "https://github.com/eddy-99/eddys-3d-plugins-ingetrazo",
+   "download": "https://raw.githubusercontent.com/eddy-99/eddys-3d-plugins-ingetrazo/0361209f0dfd3a00ddef4dbe56613461e31cfac3/plugins/3D_Eddys/ed3d_round_bevel.py",
+   "sha256": "51fb6ed5246fbf087ead6a38f22b45793cb1f884992efcd21ea72d2d5f21c15f",
+   "ingetrazo": "0.5.11",
+   "tags": [
+    "drawing"
+   ],
+   "screenshot": "ed3d_round_bevel.webp",
+   "name": {
+    "es": "Redondear y biselar 3D",
+    "en": "3D Round & Bevel",
+    "pt": "Arredondar e chanfrar 3D"
+   },
+   "summary": {
+    "es": "Redondea, chaflana, hace media caña o moldura solo en las aristas que eliges, con un control de curva y Deshacer.",
+    "en": "Round over, chamfer, cove or mould just the edges you pick, with a curve slider and Undo.",
+    "pt": "Arredonda, chanfra, faz meia-cana ou moldura só nas arestas que escolhe, com controlo de curva e Desfazer."
+   },
+   "reviewed": false,
+   "added_at": "2026-12-06T20:31Z",
+   "updated_at": "2026-12-06T20:31Z",
+   "screenshot_sha": "9e6ec93f2ab46324",
+   "thumb": "ed3d_round_bevel.webp"
   },
   {
    "id": "render_studio",
@@ -3994,6 +4190,36 @@
    "thumb": "comfyui_renderer.webp"
   },
   {
+   "id": "ed3d_resegment",
+   "version": "1.0",
+   "author": "Phillip Edwards (Eddy)",
+   "author_url": "https://github.com/eddy-99",
+   "license": "GPL-3.0-or-later",
+   "repository": "https://github.com/eddy-99/eddys-3d-plugins-ingetrazo",
+   "download": "https://raw.githubusercontent.com/eddy-99/eddys-3d-plugins-ingetrazo/0361209f0dfd3a00ddef4dbe56613461e31cfac3/plugins/3D_Eddys/ed3d_resegment.py",
+   "sha256": "3fdc33224e37dc2ddb8a4c644cd1295814ebab5857e96811e0f324ba687c835e",
+   "ingetrazo": "0.5.11",
+   "tags": [
+    "drawing"
+   ],
+   "screenshot": "ed3d_resegment.webp",
+   "name": {
+    "es": "Resegmentar 3D",
+    "en": "3D Resegment",
+    "pt": "Ressegmentar 3D"
+   },
+   "summary": {
+    "es": "Cambia el número de lados de cilindros y arcos ya hechos, para círculos más redondos, con Deshacer.",
+    "en": "Change the number of sides on cylinders and arcs after they are made, for rounder circles, with Undo.",
+    "pt": "Altera o número de lados de cilindros e arcos já feitos, para círculos mais redondos, com Desfazer."
+   },
+   "reviewed": false,
+   "added_at": "2026-12-06T20:30Z",
+   "updated_at": "2026-12-06T20:30Z",
+   "screenshot_sha": "dc6c25792e9d8186",
+   "thumb": "ed3d_resegment.webp"
+  },
+  {
    "id": "igz_rosco_lt",
    "version": "4.0.0",
    "author": "Pedro Eugenio Pagán",
@@ -4023,6 +4249,36 @@
    "updated_at": "2026-11-24T01:04Z",
    "screenshot_sha": "ef768d3d925ca716",
    "thumb": "igz_rosco_lt.webp"
+  },
+  {
+   "id": "igz_same_mat",
+   "version": "1.2.3",
+   "author": "MoonDragon",
+   "author_url": "https://github.com/MoonDragon-MD/",
+   "license": "MIT",
+   "repository": "https://github.com/MoonDragon-MD/IngeTrazo-same_mat",
+   "download": "https://raw.githubusercontent.com/MoonDragon-MD/IngeTrazo-same_mat/V.1/igz_same_mat.py",
+   "sha256": "5f2057d2f6a712683be634c5c80b36e7b4f8035af624ada4cfed6ac7d02889b6",
+   "ingetrazo": "0.5.9",
+   "tags": [
+    "rendering"
+   ],
+   "screenshot": "igz_same_mat.png",
+   "name": {
+    "es": "Same Mat",
+    "en": "Same Mat",
+    "pt": "Same Mat"
+   },
+   "summary": {
+    "es": "Selecciona y colorea las caras conectadas por el mismo material.",
+    "en": "Select and color the faces connected by the same material.",
+    "pt": "Selecione e pinte as faces conectadas pelo mesmo material."
+   },
+   "reviewed": false,
+   "added_at": "2026-12-06T20:32Z",
+   "updated_at": "2026-12-06T20:32Z",
+   "screenshot_sha": "4cc406e5d964d69f",
+   "thumb": "igz_same_mat.webp"
   },
   {
    "id": "select_curve",
@@ -4184,13 +4440,14 @@
    "author_url": "https://github.com/eddy-99",
    "license": "GPL-3.0-or-later",
    "repository": "https://github.com/eddy-99/eddys-3d-plugins-ingetrazo",
-   "download": "https://raw.githubusercontent.com/eddy-99/eddys-3d-plugins-ingetrazo/38775dfb6ea25fcc565f7e3d3c3d507a27417899/plugins/3D_Eddys/ed3d_subframe.py",
+   "download": "https://raw.githubusercontent.com/eddy-99/eddys-3d-plugins-ingetrazo/0361209f0dfd3a00ddef4dbe56613461e31cfac3/plugins/3D_Eddys/ed3d_subframe.py",
    "sha256": "fd987981bff5797dfe24b88418d63a5925db7a6cd2cc04812e5198e353a19ef2",
    "ingetrazo": "0.5.11",
    "tags": [
     "drawing",
     "fabrication"
    ],
+   "screenshot": "subframe.webp",
    "name": {
     "es": "Subestructura 3D",
     "en": "3D Subframe",
@@ -4203,7 +4460,9 @@
    },
    "reviewed": false,
    "added_at": "2026-11-16T05:31Z",
-   "updated_at": "2026-11-28T11:17Z"
+   "updated_at": "2026-11-28T11:17Z",
+   "screenshot_sha": "de8bb6c188ed4536",
+   "thumb": "subframe.webp"
   },
   {
    "id": "igz_solids",
@@ -4249,7 +4508,7 @@
    "author_url": "https://github.com/eddy-99",
    "license": "GPL-3.0-or-later",
    "repository": "https://github.com/eddy-99/eddys-3d-plugins-ingetrazo",
-   "download": "https://raw.githubusercontent.com/eddy-99/eddys-3d-plugins-ingetrazo/37e88b091ec60d8ad9060097229fb598b37f5cd4/plugins/3D_Eddys/ed3d_wood_planking.py",
+   "download": "https://raw.githubusercontent.com/eddy-99/eddys-3d-plugins-ingetrazo/0361209f0dfd3a00ddef4dbe56613461e31cfac3/plugins/3D_Eddys/ed3d_wood_planking.py",
    "sha256": "98a20ca8812786adb4957aad6d85a6bdc478228b2d200b1d6cad05d8b9d9447b",
    "ingetrazo": "0.5.11",
    "tags": [
@@ -4270,7 +4529,7 @@
    "reviewed": false,
    "added_at": "2026-11-01T14:54Z",
    "updated_at": "2026-11-19T20:55Z",
-   "screenshot_sha": "c125db265c9b3a0e",
+   "screenshot_sha": "d85938cdeff2101d",
    "thumb": "wood_planking.webp"
   },
   {
@@ -4310,7 +4569,7 @@
    "author_url": "https://github.com/eddy-99",
    "license": "GPL-3.0-or-later",
    "repository": "https://github.com/eddy-99/eddys-3d-plugins-ingetrazo",
-   "download": "https://raw.githubusercontent.com/eddy-99/eddys-3d-plugins-ingetrazo/38775dfb6ea25fcc565f7e3d3c3d507a27417899/plugins/3D_Eddys/ed3d_roof_tiles.py",
+   "download": "https://raw.githubusercontent.com/eddy-99/eddys-3d-plugins-ingetrazo/0361209f0dfd3a00ddef4dbe56613461e31cfac3/plugins/3D_Eddys/ed3d_roof_tiles.py",
    "sha256": "ece87d8351cf4c866ca0bfb9b48f16984d471bee1d1dcb14472979ca8bb1dff4",
    "ingetrazo": "0.5.11",
    "tags": [
@@ -4331,7 +4590,7 @@
    "reviewed": false,
    "added_at": "2026-11-01T14:54Z",
    "updated_at": "2026-11-28T11:15Z",
-   "screenshot_sha": "1a915f3acb0354ca",
+   "screenshot_sha": "8660e114b7ec7ed4",
    "thumb": "roof_tiles.webp"
   },
   {
@@ -4366,6 +4625,37 @@
    "updated_at": "2026-10-25T01:06Z",
    "screenshot_sha": "b49083705e0afee7",
    "thumb": "terraroad.webp"
+  },
+  {
+   "id": "ed3d_text_on_object",
+   "version": "1.0",
+   "author": "Phillip Edwards (Eddy)",
+   "author_url": "https://github.com/eddy-99",
+   "license": "GPL-3.0-or-later",
+   "repository": "https://github.com/eddy-99/eddys-3d-plugins-ingetrazo",
+   "download": "https://raw.githubusercontent.com/eddy-99/eddys-3d-plugins-ingetrazo/0361209f0dfd3a00ddef4dbe56613461e31cfac3/plugins/3D_Eddys/ed3d_text_on_object.py",
+   "sha256": "c6273daa4a1eae38156c3dd26238401428f1071c603332769d855e89e1cb1b1e",
+   "ingetrazo": "0.5.11",
+   "tags": [
+    "drawing",
+    "fabrication"
+   ],
+   "screenshot": "ed3d_text_on_object.webp",
+   "name": {
+    "es": "Texto sobre objeto 3D",
+    "en": "3D Text on Object",
+    "pt": "Texto sobre objeto 3D"
+   },
+   "summary": {
+    "es": "Letras en relieve o grabadas sobre cualquier cara, con borde y fondo, listas para imprimir.",
+    "en": "Raised or cut-in lettering on any face, with a border and backing plate, ready to print.",
+    "pt": "Letras em relevo ou gravadas em qualquer face, com moldura e fundo, prontas a imprimir."
+   },
+   "reviewed": false,
+   "added_at": "2026-12-06T20:30Z",
+   "updated_at": "2026-12-06T20:30Z",
+   "screenshot_sha": "7247967c76f50321",
+   "thumb": "ed3d_text_on_object.webp"
   },
   {
    "id": "texture_library",
@@ -4458,13 +4748,13 @@
   },
   {
    "id": "loft",
-   "version": "1.1",
+   "version": "1.2",
    "author": "Phillip Edwards (Eddy)",
    "author_url": "https://github.com/eddy-99",
    "license": "GPL-3.0-or-later",
    "repository": "https://github.com/eddy-99/eddys-3d-plugins-ingetrazo",
-   "download": "https://raw.githubusercontent.com/eddy-99/eddys-3d-plugins-ingetrazo/37e88b091ec60d8ad9060097229fb598b37f5cd4/plugins/3D_Eddys/ed3d_loft.py",
-   "sha256": "5d4a724e7a7f95ed4bc9dc2ac5778dd7250bfa3d1002e376bcc933d5070a9baa",
+   "download": "https://raw.githubusercontent.com/eddy-99/eddys-3d-plugins-ingetrazo/0361209f0dfd3a00ddef4dbe56613461e31cfac3/plugins/3D_Eddys/ed3d_loft.py",
+   "sha256": "aac6637a03de0a52ffe88e7413a8baa097e1aed5ab4439fb1f84e17042861002",
    "ingetrazo": "0.5.11",
    "tags": [
     "drawing"
@@ -4482,7 +4772,7 @@
    },
    "reviewed": false,
    "added_at": "2026-11-01T17:46Z",
-   "updated_at": "2026-11-19T20:47Z",
+   "updated_at": "2026-12-06T20:30Z",
    "screenshot_sha": "1c2b8135a4c74c5b",
    "thumb": "loft.webp"
   },
@@ -4523,7 +4813,7 @@
    "author_url": "https://github.com/eddy-99",
    "license": "GPL-3.0-or-later",
    "repository": "https://github.com/eddy-99/eddys-3d-plugins-ingetrazo",
-   "download": "https://raw.githubusercontent.com/eddy-99/eddys-3d-plugins-ingetrazo/24124eafe78aad60a4dfa87768cc1744cff7c5f4/plugins/3D_Eddys/ed3d_soil_waste_pipes.py",
+   "download": "https://raw.githubusercontent.com/eddy-99/eddys-3d-plugins-ingetrazo/0361209f0dfd3a00ddef4dbe56613461e31cfac3/plugins/3D_Eddys/ed3d_soil_waste_pipes.py",
    "sha256": "b31b68e2fbbb25d3127da748d73518e0363e16fbd0198aeb19f75a05ffb881e8",
    "ingetrazo": "0.5.11",
    "tags": [
@@ -4543,7 +4833,7 @@
    "reviewed": false,
    "added_at": "2026-11-01T14:54Z",
    "updated_at": "2026-11-20T21:19Z",
-   "screenshot_sha": "617835f501dbc06e",
+   "screenshot_sha": "f130ff30b0546ed9",
    "thumb": "soil_waste_pipes.webp"
   },
   {
@@ -4643,7 +4933,7 @@
    "author_url": "https://github.com/eddy-99",
    "license": "GPL-3.0-or-later",
    "repository": "https://github.com/eddy-99/eddys-3d-plugins-ingetrazo",
-   "download": "https://raw.githubusercontent.com/eddy-99/eddys-3d-plugins-ingetrazo/37e88b091ec60d8ad9060097229fb598b37f5cd4/plugins/3D_Eddys/ed3d_fences_gates.py",
+   "download": "https://raw.githubusercontent.com/eddy-99/eddys-3d-plugins-ingetrazo/0361209f0dfd3a00ddef4dbe56613461e31cfac3/plugins/3D_Eddys/ed3d_fences_gates.py",
    "sha256": "36538da7dfd1f00fa67983f75cc885b0eb541814ab61c27a0b2003c58c7502f4",
    "ingetrazo": "0.5.11",
    "tags": [
@@ -4663,7 +4953,7 @@
    "reviewed": false,
    "added_at": "2026-11-01T14:54Z",
    "updated_at": "2026-11-19T20:44Z",
-   "screenshot_sha": "dc1254ffe4dc2be6",
+   "screenshot_sha": "cf75b03f65d0d878",
    "thumb": "fences_gates.webp"
   },
   {
@@ -4673,7 +4963,7 @@
    "author_url": "https://github.com/eddy-99",
    "license": "GPL-3.0-or-later",
    "repository": "https://github.com/eddy-99/eddys-3d-plugins-ingetrazo",
-   "download": "https://raw.githubusercontent.com/eddy-99/eddys-3d-plugins-ingetrazo/6e457e7775536830ca50d4ab735d42fc1b7efa49/plugins/3D_Eddys/ed3d_period_windows.py",
+   "download": "https://raw.githubusercontent.com/eddy-99/eddys-3d-plugins-ingetrazo/0361209f0dfd3a00ddef4dbe56613461e31cfac3/plugins/3D_Eddys/ed3d_period_windows.py",
    "sha256": "4a048ae0fd3a1b2c8a6e8fcddeb88e6ac71a694d97113e5a1642f9e7f881db95",
    "ingetrazo": "0.5.11",
    "tags": [
@@ -4693,7 +4983,7 @@
    "reviewed": false,
    "added_at": "2026-11-01T14:54Z",
    "updated_at": "2026-11-27T09:17Z",
-   "screenshot_sha": "05a5b4f3f10bcafe",
+   "screenshot_sha": "3cce1d668916b7ce",
    "thumb": "period_windows.webp"
   },
   {
